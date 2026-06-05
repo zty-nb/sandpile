@@ -19,7 +19,7 @@ k = coefficients[0]
 b = coefficients[1] 
 
 # 生成拟合直线的 Y 坐标
-fit_line = k * sqrt_M + b
+fit_line = k * sqrt_M + b   
 
 # ==========================================
 # 3. 绘制顶刊级别的高清图表

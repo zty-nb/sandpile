@@ -132,3 +132,4 @@ if __name__ == '__main__':
     save_identity_animation(frames_list, found_iter, filename=f'identity_evolution_L{L_SIZE}.gif', fps=1)
     
     print(f"\n🎉 求解与渲染全部完成！总耗时: {time.time() - start_time:.2f} 秒")
+    print("end")
