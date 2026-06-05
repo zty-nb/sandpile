@@ -16,7 +16,7 @@ sqrt_M = np.sqrt(M_values)
 # 进行一次多项式拟合 (y = kx + b)，算出斜率 k 和截距 b
 coefficients = np.polyfit(sqrt_M, R_values, 1)
 k = coefficients[0]
-b = coefficients[1]
+b = coefficients[1] 
 
 # 生成拟合直线的 Y 坐标
 fit_line = k * sqrt_M + b
